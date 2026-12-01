@@ -1,5 +1,5 @@
 {
-  "updated_at": "30 Nov 2026, 4:41 PM",
+  "updated_at": "02 Dec 2026, 12:16 AM",
   "is_demo": false,
   "market": {
     "NIFTY 50": {
@@ -20,14 +20,14 @@
     "INDIA VIX": {
       "price": 16.16,
       "change": -0.39,
-      "pct": -2.39
+      "pct": -2.36
     }
   },
   "breadth": {
-    "bullish": 69,
-    "neutral": 15,
+    "bullish": 70,
+    "neutral": 14,
     "bearish": 13,
-    "summary_hi": "बाज़ार आज <b>तेज़ी (bullish)</b> की तरफ़ है — 97 में से 69 stocks में खरीदारी का रुझान। माहौल खरीदारी के पक्ष में, पर SL ज़रूर रखें।"
+    "summary_hi": "बाज़ार आज <b>तेज़ी (bullish)</b> की तरफ़ है — 97 में से 70 stocks में खरीदारी का रुझान। माहौल खरीदारी के पक्ष में, पर SL ज़रूर रखें।"
   },
   "sectors": [
     {
@@ -51,15 +51,15 @@
       "strength": "strong"
     },
     {
+      "name": "Insurance",
+      "strength": "strong"
+    },
+    {
       "name": "Realty",
       "strength": "strong"
     },
     {
       "name": "Auto",
-      "strength": "strong"
-    },
-    {
-      "name": "Insurance",
       "strength": "strong"
     }
   ],
@@ -90,7 +90,7 @@
       "rsi": 47.5,
       "adx": 27.1,
       "vol": 1.68,
-      "pe": 15.7,
+      "pe": 15.3,
       "roe": 15,
       "mcap": "2.2L Cr",
       "support": [
@@ -135,9 +135,9 @@
       "rsi": 56.0,
       "adx": 18.6,
       "vol": 2.31,
-      "pe": 8.4,
+      "pe": 8.2,
       "roe": 16,
-      "mcap": "1.4L Cr",
+      "mcap": "1.3L Cr",
       "support": [
         300,
         296
@@ -180,9 +180,9 @@
       "rsi": 46.5,
       "adx": 19.6,
       "vol": 1.92,
-      "pe": 22.5,
+      "pe": 21.8,
       "roe": 36,
-      "mcap": "2.9L Cr",
+      "mcap": "2.8L Cr",
       "support": [
         10433,
         9906
@@ -225,7 +225,7 @@
       "rsi": 56.6,
       "adx": 26.4,
       "vol": 1.77,
-      "pe": 15.2,
+      "pe": 15.4,
       "roe": 16,
       "mcap": "1.9L Cr",
       "support": [
@@ -269,9 +269,9 @@
       "rsi": 62.1,
       "adx": 22.7,
       "vol": 2.28,
-      "pe": 75.4,
+      "pe": 74.8,
       "roe": 13,
-      "mcap": "2.4L Cr",
+      "mcap": "2.3L Cr",
       "support": [
         3102
       ],
@@ -312,10 +312,10 @@
       "rr": 1.33,
       "rsi": 44.8,
       "adx": 15.7,
-      "vol": 2.93,
-      "pe": 56.3,
+      "vol": 2.94,
+      "pe": 55.8,
       "roe": 6,
-      "mcap": "3.6L Cr",
+      "mcap": "3.5L Cr",
       "support": [
         2547,
         2431
@@ -338,7 +338,7 @@
         2640.4,
         2639.1
       ],
-      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 15.7 (trend अभी कमज़ोर है नीचे की तरफ़), RSI 44.8 कमज़ोरी दिखा रहा है। Volume average से 2.93× ज़्यादा — खरीदारों का दम।",
+      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 15.7 (trend अभी कमज़ोर है नीचे की तरफ़), RSI 44.8 कमज़ोरी दिखा रहा है। Volume average से 2.94× ज़्यादा — खरीदारों का दम।",
       "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹2,753 (इसके ऊपर गया तो निकलें)।",
       "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
     },
@@ -358,7 +358,7 @@
       "rsi": 68.9,
       "adx": 40.7,
       "vol": 1.74,
-      "pe": 71.3,
+      "pe": 71.2,
       "roe": 14,
       "mcap": "1.9L Cr",
       "support": [
@@ -402,9 +402,9 @@
       "rsi": 70.3,
       "adx": 33.4,
       "vol": 1.78,
-      "pe": 43.1,
+      "pe": 41.9,
       "roe": 13,
-      "mcap": "4.7L Cr",
+      "mcap": "4.6L Cr",
       "support": [
         1828,
         1722
@@ -446,9 +446,9 @@
       "rsi": 71.4,
       "adx": 34.7,
       "vol": 1.63,
-      "pe": 60.1,
+      "pe": 58.0,
       "roe": 7,
-      "mcap": "94,477 Cr",
+      "mcap": "91,862 Cr",
       "support": [
         21770,
         21665
@@ -489,10 +489,10 @@
       "rr": 1.33,
       "rsi": 69.9,
       "adx": 23.3,
-      "vol": 5.23,
-      "pe": 56.8,
+      "vol": 5.24,
+      "pe": 57.6,
       "roe": 23,
-      "mcap": "—",
+      "mcap": "1.6L Cr",
       "support": [
         48370,
         46850
@@ -514,7 +514,7 @@
         49170.0,
         53100.0
       ],
-      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 23.3 (trend ठीक-ठाक है), RSI 69.9। Volume average से 5.23× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
+      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 23.3 (trend ठीक-ठाक है), RSI 69.9। Volume average से 5.24× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
       "watch_hi": "₹51,134 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
       "exit_hi": "T1 ₹55,721 पर आधा profit book करें, बाकी T2 ₹57,687 के लिए रखें। SL ₹51,134 trailing करते रहें।"
     }
