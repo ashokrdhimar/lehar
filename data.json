@@ -1,32 +1,32 @@
 {
-  "updated_at": "11 Dec 2026, 11:13 PM",
+  "updated_at": "14 Dec 2026, 10:27 PM",
   "is_demo": false,
   "market": {
     "NIFTY 50": {
-      "price": 25921.8,
-      "change": 202.35,
-      "pct": 0.79
+      "price": 25931.5,
+      "change": 9.7,
+      "pct": 0.04
     },
     "BANK NIFTY": {
-      "price": 64552.9,
-      "change": 683.35,
-      "pct": 1.07
+      "price": 64391.65,
+      "change": -161.25,
+      "pct": -0.25
     },
     "SENSEX": {
-      "price": 84623.56,
-      "change": 783.79,
-      "pct": 0.93
+      "price": 84350.42,
+      "change": -254.77,
+      "pct": -0.3
     },
     "INDIA VIX": {
-      "price": 14.85,
-      "change": 0.32,
-      "pct": 2.24
+      "price": 14.97,
+      "change": 0.12,
+      "pct": 0.79
     }
   },
   "breadth": {
     "bullish": 64,
-    "neutral": 11,
-    "bearish": 22,
+    "neutral": 10,
+    "bearish": 23,
     "summary_hi": "बाज़ार आज <b>तेज़ी (bullish)</b> की तरफ़ है — 97 में से 64 stocks में खरीदारी का रुझान। माहौल खरीदारी के पक्ष में, पर SL ज़रूर रखें।"
   },
   "sectors": [
@@ -51,15 +51,15 @@
       "strength": "strong"
     },
     {
+      "name": "Capital Goods",
+      "strength": "strong"
+    },
+    {
       "name": "Realty",
       "strength": "strong"
     },
     {
       "name": "Auto",
-      "strength": "strong"
-    },
-    {
-      "name": "Insurance",
       "strength": "strong"
     }
   ],
@@ -67,102 +67,100 @@
     "index": "Nifty 50",
     "verdict": "AVOID",
     "regime": "Strong Trend Up",
-    "adx": 41.2,
-    "reason_hi": "Strong trend (ADX 41.2). Avoid selling on the trend side - high gap/breakout risk.",
+    "adx": 39.8,
+    "reason_hi": "Strong trend (ADX 39.8). Avoid selling on the trend side - high gap/breakout risk.",
     "ce_strike": 27250,
-    "pe_strike": 25000,
-    "expected": "25,027 – 26,817"
+    "pe_strike": 25050,
+    "expected": "25,053 – 26,810"
   },
   "setups": [
     {
-      "symbol": "IOC",
-      "sector": "Energy",
+      "symbol": "SUNPHARMA",
+      "sector": "Pharma",
       "direction": "LONG",
       "rating": "STRONG_BUY",
-      "setup": "Bullish Pullback to EMA20",
-      "score": 78,
-      "cmp": 147,
-      "entry": 147,
-      "sl": 142,
-      "t1": 153,
-      "t2": 158,
+      "setup": "Bullish Breakout (Volume)",
+      "score": 90,
+      "cmp": 1991,
+      "entry": 1991,
+      "sl": 1927,
+      "t1": 2076,
+      "t2": 2140,
       "rr": 1.33,
-      "rsi": 57.0,
-      "adx": 29.7,
-      "vol": 1.25,
-      "pe": 4.2,
-      "roe": 23,
-      "mcap": "2.1L Cr",
+      "rsi": 65.7,
+      "adx": 34.8,
+      "vol": 2.46,
+      "pe": 43.6,
+      "roe": 13,
+      "mcap": "4.8L Cr",
       "support": [
-        142,
-        141
+        1872,
+        1852
       ],
       "resistance": [
-        150,
-        152
+        2076
       ],
       "spark": [
-        144.42,
-        144.21,
-        142.91,
-        143.59,
-        141.14,
-        141.96,
-        144.31,
-        145.0,
-        147.7,
-        148.76,
-        145.87,
-        146.87
+        1899.9,
+        1970.0,
+        1913.4,
+        1895.5,
+        1900.5,
+        1872.4,
+        1915.0,
+        1920.0,
+        1937.1,
+        1918.0,
+        1927.0,
+        1991.0
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 29.7 (trend दमदार है), RSI 57.0 healthy। Volume सामान्य है।",
-      "watch_hi": "₹142 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹150 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹153 पर आधा profit book करें, बाकी T2 ₹158 के लिए रखें। SL ₹142 trailing करते रहें।"
+      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 34.8 (trend दमदार है), RSI 65.7। Volume average से 2.46× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
+      "watch_hi": "₹1,927 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
+      "exit_hi": "T1 ₹2,076 पर आधा profit book करें, बाकी T2 ₹2,140 के लिए रखें। SL ₹1,927 trailing करते रहें।"
     },
     {
-      "symbol": "BAJAJFINSV",
-      "sector": "Finance",
+      "symbol": "INDHOTEL",
+      "sector": "Hospitality",
       "direction": "LONG",
       "rating": "BUY",
       "setup": "Bullish Pullback to EMA20",
-      "score": 70,
-      "cmp": 1865,
-      "entry": 1865,
-      "sl": 1792,
-      "t1": 1962,
-      "t2": 2035,
+      "score": 73,
+      "cmp": 919,
+      "entry": 919,
+      "sl": 885,
+      "t1": 964,
+      "t2": 998,
       "rr": 1.33,
-      "rsi": 55.8,
-      "adx": 29.7,
-      "vol": 0.73,
-      "pe": 28.2,
-      "roe": 15,
-      "mcap": "3.0L Cr",
+      "rsi": 61.9,
+      "adx": 45.0,
+      "vol": 1.04,
+      "pe": 59.2,
+      "roe": 17,
+      "mcap": "1.3L Cr",
       "support": [
-        1700,
-        1625
+        708,
+        705
       ],
       "resistance": [
-        1906,
-        1990
+        926
       ],
       "spark": [
-        1885.9,
-        1849.0,
-        1884.1,
-        1839.1,
-        1813.0,
-        1818.0,
-        1776.6,
-        1799.2,
-        1834.3,
-        1831.0,
-        1835.5,
-        1865.0
+        884.8,
+        894.3,
+        918.0,
+        921.0,
+        901.9,
+        905.85,
+        906.9,
+        904.5,
+        920.9,
+        903.85,
+        920.25,
+        918.7
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 29.7 (trend दमदार है), RSI 55.8 healthy। Volume सामान्य है।",
-      "watch_hi": "₹1,792 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,906 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹1,962 पर आधा profit book करें, बाकी T2 ₹2,035 के लिए रखें। SL ₹1,792 trailing करते रहें।"
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 45.0 (trend दमदार है), RSI 61.9 healthy। Volume सामान्य है।",
+      "watch_hi": "₹885 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹926 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹964 पर आधा profit book करें, बाकी T2 ₹998 के लिए रखें। SL ₹885 trailing करते रहें।"
     },
     {
       "symbol": "BAJFINANCE",
@@ -171,27 +169,26 @@
       "rating": "BUY",
       "setup": "Bullish Pullback to EMA20",
       "score": 70,
-      "cmp": 1096,
-      "entry": 1096,
-      "sl": 1051,
-      "t1": 1156,
-      "t2": 1201,
+      "cmp": 1104,
+      "entry": 1104,
+      "sl": 1060,
+      "t1": 1162,
+      "t2": 1206,
       "rr": 1.33,
-      "rsi": 55.4,
-      "adx": 29.2,
-      "vol": 0.76,
-      "pe": 31.5,
+      "rsi": 56.8,
+      "adx": 28.2,
+      "vol": 0.87,
+      "pe": 31.7,
       "roe": 19,
-      "mcap": "6.9L Cr",
+      "mcap": "7.0L Cr",
       "support": [
         1078,
-        937
+        1050
       ],
       "resistance": [
         1148
       ],
       "spark": [
-        1097.85,
         1080.0,
         1097.45,
         1086.0,
@@ -202,11 +199,12 @@
         1080.5,
         1090.9,
         1073.4,
-        1096.0
+        1096.0,
+        1103.5
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 29.2 (trend दमदार है), RSI 55.4 healthy। Volume सामान्य है।",
-      "watch_hi": "₹1,051 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,148 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹1,156 पर आधा profit book करें, बाकी T2 ₹1,201 के लिए रखें। SL ₹1,051 trailing करते रहें।"
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 28.2 (trend दमदार है), RSI 56.8 healthy। Volume सामान्य है।",
+      "watch_hi": "₹1,060 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,148 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹1,162 पर आधा profit book करें, बाकी T2 ₹1,206 के लिए रखें। SL ₹1,060 trailing करते रहें।"
     },
     {
       "symbol": "LT",
@@ -215,16 +213,16 @@
       "rating": "BUY",
       "setup": "Bullish Pullback to EMA20",
       "score": 70,
-      "cmp": 4164,
-      "entry": 4164,
-      "sl": 4056,
-      "t1": 4306,
-      "t2": 4413,
+      "cmp": 4176,
+      "entry": 4176,
+      "sl": 4071,
+      "t1": 4314,
+      "t2": 4418,
       "rr": 1.33,
-      "rsi": 57.9,
-      "adx": 37.1,
-      "vol": 1.0,
-      "pe": 32.1,
+      "rsi": 59.0,
+      "adx": 36.3,
+      "vol": 0.65,
+      "pe": 32.2,
       "roe": 18,
       "mcap": "5.7L Cr",
       "support": [
@@ -236,7 +234,6 @@
         4259
       ],
       "spark": [
-        4132.1,
         4108.5,
         4200.0,
         4132.4,
@@ -247,56 +244,12 @@
         4160.0,
         4137.5,
         4113.0,
-        4163.5
+        4163.5,
+        4175.5
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 37.1 (trend दमदार है), RSI 57.9 healthy। Volume सामान्य है।",
-      "watch_hi": "₹4,056 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹4,232 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹4,306 पर आधा profit book करें, बाकी T2 ₹4,413 के लिए रखें। SL ₹4,056 trailing करते रहें।"
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sector": "Pharma",
-      "direction": "LONG",
-      "rating": "BUY",
-      "setup": "Bullish Pullback to EMA20",
-      "score": 70,
-      "cmp": 1927,
-      "entry": 1927,
-      "sl": 1866,
-      "t1": 2008,
-      "t2": 2068,
-      "rr": 1.33,
-      "rsi": 57.6,
-      "adx": 33.5,
-      "vol": 0.94,
-      "pe": 42.2,
-      "roe": 13,
-      "mcap": "4.6L Cr",
-      "support": [
-        1872,
-        1852
-      ],
-      "resistance": [
-        1944,
-        1970
-      ],
-      "spark": [
-        1915.7,
-        1899.9,
-        1970.0,
-        1913.4,
-        1895.5,
-        1900.5,
-        1872.4,
-        1915.0,
-        1920.0,
-        1937.1,
-        1918.0,
-        1927.0
-      ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 33.5 (trend दमदार है), RSI 57.6 healthy। Volume सामान्य है।",
-      "watch_hi": "₹1,866 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,944 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹2,008 पर आधा profit book करें, बाकी T2 ₹2,068 के लिए रखें। SL ₹1,866 trailing करते रहें।"
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 36.3 (trend दमदार है), RSI 59.0 healthy। Volume सामान्य है।",
+      "watch_hi": "₹4,071 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹4,232 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹4,314 पर आधा profit book करें, बाकी T2 ₹4,418 के लिए रखें। SL ₹4,071 trailing करते रहें।"
     },
     {
       "symbol": "TATACONSUM",
@@ -305,16 +258,16 @@
       "rating": "BUY",
       "setup": "Bullish Pullback to EMA20",
       "score": 70,
-      "cmp": 1146,
-      "entry": 1146,
-      "sl": 1106,
-      "t1": 1200,
-      "t2": 1241,
+      "cmp": 1144,
+      "entry": 1144,
+      "sl": 1103,
+      "t1": 1198,
+      "t2": 1238,
       "rr": 1.33,
-      "rsi": 57.9,
-      "adx": 34.5,
-      "vol": 0.69,
-      "pe": 66.8,
+      "rsi": 57.3,
+      "adx": 33.9,
+      "vol": 0.59,
+      "pe": 66.6,
       "roe": 8,
       "mcap": "1.1L Cr",
       "support": [
@@ -325,7 +278,6 @@
         1186
       ],
       "spark": [
-        1164.0,
         1155.0,
         1112.2,
         1133.4,
@@ -336,99 +288,56 @@
         1154.8,
         1145.5,
         1132.0,
-        1146.1
+        1146.1,
+        1143.9
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 34.5 (trend दमदार है), RSI 57.9 healthy। Volume सामान्य है।",
-      "watch_hi": "₹1,106 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,186 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹1,200 पर आधा profit book करें, बाकी T2 ₹1,241 के लिए रखें। SL ₹1,106 trailing करते रहें।"
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 33.9 (trend दमदार है), RSI 57.3 healthy। Volume सामान्य है।",
+      "watch_hi": "₹1,103 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,186 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹1,198 पर आधा profit book करें, बाकी T2 ₹1,238 के लिए रखें। SL ₹1,103 trailing करते रहें।"
     },
     {
-      "symbol": "TITAN",
-      "sector": "Consumer",
+      "symbol": "BOSCHLTD",
+      "sector": "Auto",
       "direction": "LONG",
       "rating": "BUY",
-      "setup": "Bullish Pullback to EMA20",
+      "setup": "Bullish Breakout (Volume)",
       "score": 70,
-      "cmp": 4812,
-      "entry": 4812,
-      "sl": 4623,
-      "t1": 5064,
-      "t2": 5253,
+      "cmp": 57700,
+      "entry": 57700,
+      "sl": 55709,
+      "t1": 60355,
+      "t2": 62345,
       "rr": 1.33,
-      "rsi": 56.7,
-      "adx": 19.2,
-      "vol": 1.1,
-      "pe": 60.7,
-      "roe": 45,
-      "mcap": "4.3L Cr",
+      "rsi": 79.3,
+      "adx": 42.6,
+      "vol": 1.59,
+      "pe": 61.7,
+      "roe": 23,
+      "mcap": "—",
       "support": [
-        4538,
-        4524
+        48445,
+        48370
       ],
       "resistance": [
-        5057
+        60355
       ],
       "spark": [
-        4631.1,
-        4675.3,
-        4715.0,
-        4710.0,
-        4600.7,
-        4612.4,
-        4575.0,
-        4668.4,
-        4828.7,
-        4765.8,
-        4813.7,
-        4811.8
+        49170.0,
+        53100.0,
+        53800.0,
+        53810.0,
+        53415.0,
+        53995.0,
+        56300.0,
+        56475.0,
+        56900.0,
+        56820.0,
+        56900.0,
+        57700.0
       ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 19.2 (trend अभी कमज़ोर है), RSI 56.7 healthy। Volume सामान्य है।",
-      "watch_hi": "₹4,623 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹5,057 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹5,064 पर आधा profit book करें, बाकी T2 ₹5,253 के लिए रखें। SL ₹4,623 trailing करते रहें।"
-    },
-    {
-      "symbol": "DLF",
-      "sector": "Realty",
-      "direction": "LONG",
-      "rating": "BUY",
-      "setup": "Bullish Pullback to EMA20",
-      "score": 70,
-      "cmp": 799,
-      "entry": 799,
-      "sl": 771,
-      "t1": 836,
-      "t2": 865,
-      "rr": 1.33,
-      "rsi": 61.9,
-      "adx": 37.3,
-      "vol": 0.98,
-      "pe": 43.3,
-      "roe": 10,
-      "mcap": "2.0L Cr",
-      "support": [
-        770,
-        648
-      ],
-      "resistance": [
-        816
-      ],
-      "spark": [
-        807.8,
-        805.45,
-        810.0,
-        804.95,
-        794.9,
-        801.05,
-        799.0,
-        786.0,
-        803.55,
-        788.0,
-        788.5,
-        798.8
-      ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 37.3 (trend दमदार है), RSI 61.9 healthy। Volume सामान्य है।",
-      "watch_hi": "₹771 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹816 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹836 पर आधा profit book करें, बाकी T2 ₹865 के लिए रखें। SL ₹771 trailing करते रहें।"
+      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 42.6 (trend दमदार है), RSI 79.3। Volume average से 1.59× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
+      "watch_hi": "₹55,709 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
+      "exit_hi": "T1 ₹60,355 पर आधा profit book करें, बाकी T2 ₹62,345 के लिए रखें। SL ₹55,709 trailing करते रहें।"
     },
     {
       "symbol": "NESTLEIND",
@@ -437,15 +346,15 @@
       "rating": "SHORT_SETUP",
       "setup": "Bearish Pullback to EMA20",
       "score": 67,
-      "cmp": 1288,
-      "entry": 1288,
+      "cmp": 1287,
+      "entry": 1287,
       "sl": 1328,
       "t1": 1233,
-      "t2": 1193,
+      "t2": 1192,
       "rr": 1.33,
-      "rsi": 48.5,
-      "adx": 24.9,
-      "vol": 0.5,
+      "rsi": 48.4,
+      "adx": 24.2,
+      "vol": 0.74,
       "pe": 60.9,
       "roe": 80,
       "mcap": "2.5L Cr",
@@ -458,7 +367,6 @@
         1365
       ],
       "spark": [
-        1320.3,
         1317.0,
         1323.8,
         1302.6,
@@ -469,55 +377,146 @@
         1306.0,
         1297.0,
         1282.8,
-        1287.7
+        1287.7,
+        1287.3
       ],
-      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 24.9 (trend ठीक-ठाक है नीचे की तरफ़), RSI 48.5 कमज़ोरी दिखा रहा है। Volume सामान्य है।",
+      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 24.2 (trend ठीक-ठाक है नीचे की तरफ़), RSI 48.4 कमज़ोरी दिखा रहा है। Volume सामान्य है।",
       "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹1,328 (इसके ऊपर गया तो निकलें)।",
       "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
     },
     {
-      "symbol": "INDIGO",
-      "sector": "Aviation",
-      "direction": "LONG",
-      "rating": "BUY",
-      "setup": "Bullish Breakout (Volume)",
-      "score": 67,
-      "cmp": 5820,
-      "entry": 5820,
-      "sl": 5619,
-      "t1": 6088,
-      "t2": 6288,
+      "symbol": "COALINDIA",
+      "sector": "Power",
+      "direction": "SHORT",
+      "rating": "SHORT_SETUP",
+      "setup": "Bearish Pullback to EMA20",
+      "score": 62,
+      "cmp": 388,
+      "entry": 388,
+      "sl": 398,
+      "t1": 374,
+      "t2": 364,
       "rr": 1.33,
-      "rsi": 67.5,
-      "adx": 23.4,
-      "vol": 1.56,
-      "pe": "—",
-      "roe": -60,
-      "mcap": "2.3L Cr",
+      "rsi": 43.6,
+      "adx": 24.3,
+      "vol": 0.69,
+      "pe": 7.2,
+      "roe": 28,
+      "mcap": "2.4L Cr",
       "support": [
-        5429,
-        5409
+        381,
+        380
       ],
       "resistance": [
-        6088
+        397,
+        411
       ],
       "spark": [
-        5625.0,
-        5659.6,
-        5644.1,
-        5644.0,
-        5470.0,
-        5499.0,
-        5563.5,
-        5580.0,
-        5675.0,
-        5655.0,
-        5664.0,
-        5820.0
+        388.85,
+        390.95,
+        393.8,
+        392.1,
+        390.5,
+        387.5,
+        390.5,
+        391.1,
+        389.2,
+        385.9,
+        389.55,
+        387.75
       ],
-      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 23.4 (trend ठीक-ठाक है), RSI 67.5। Volume average से 1.56× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
-      "watch_hi": "₹5,619 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
-      "exit_hi": "T1 ₹6,088 पर आधा profit book करें, बाकी T2 ₹6,288 के लिए रखें। SL ₹5,619 trailing करते रहें।"
+      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 24.3 (trend ठीक-ठाक है नीचे की तरफ़), RSI 43.6 कमज़ोरी दिखा रहा है। Volume सामान्य है।",
+      "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹398 (इसके ऊपर गया तो निकलें)।",
+      "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
+    },
+    {
+      "symbol": "ONGC",
+      "sector": "Energy",
+      "direction": "SHORT",
+      "rating": "SHORT_SETUP",
+      "setup": "Bearish Pullback to EMA20",
+      "score": 62,
+      "cmp": 220,
+      "entry": 220,
+      "sl": 225,
+      "t1": 213,
+      "t2": 208,
+      "rr": 1.33,
+      "rsi": 41.5,
+      "adx": 22.1,
+      "vol": 0.69,
+      "pe": 5.6,
+      "roe": 12,
+      "mcap": "2.8L Cr",
+      "support": [
+        220,
+        219
+      ],
+      "resistance": [
+        226,
+        237
+      ],
+      "spark": [
+        224.31,
+        223.4,
+        223.18,
+        221.0,
+        223.44,
+        222.13,
+        225.98,
+        225.0,
+        221.59,
+        221.4,
+        219.29,
+        220.0
+      ],
+      "why_hi": "Bearish Pullback to EMA20 — बिकवाली का दबाव दिख रहा है। ADX 22.1 (trend ठीक-ठाक है नीचे की तरफ़), RSI 41.5 कमज़ोरी दिखा रहा है। Volume सामान्य है।",
+      "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹225 (इसके ऊपर गया तो निकलें)।",
+      "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "sector": "Finance",
+      "direction": "LONG",
+      "rating": "BUY",
+      "setup": "Bullish Pullback to EMA20",
+      "score": 62,
+      "cmp": 1778,
+      "entry": 1778,
+      "sl": 1708,
+      "t1": 1872,
+      "t2": 1943,
+      "rr": 1.33,
+      "rsi": 52.2,
+      "adx": 22.9,
+      "vol": 0.67,
+      "pe": 24.4,
+      "roe": 21,
+      "mcap": "1.5L Cr",
+      "support": [
+        1700,
+        1543
+      ],
+      "resistance": [
+        1902
+      ],
+      "spark": [
+        1802.0,
+        1804.1,
+        1801.8,
+        1778.0,
+        1775.0,
+        1732.7,
+        1716.8,
+        1759.5,
+        1767.7,
+        1766.9,
+        1782.7,
+        1778.3
+      ],
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 22.9 (trend ठीक-ठाक है), RSI 52.2 healthy। Volume सामान्य है।",
+      "watch_hi": "₹1,708 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹1,902 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹1,872 पर आधा profit book करें, बाकी T2 ₹1,943 के लिए रखें। SL ₹1,708 trailing करते रहें।"
     }
   ]
 }
