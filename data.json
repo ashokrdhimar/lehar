@@ -1,5 +1,5 @@
 {
-  "updated_at": "14 Dec 2026, 10:27 PM",
+  "updated_at": "16 Dec 2026, 2:47 AM",
   "is_demo": false,
   "market": {
     "NIFTY 50": {
@@ -13,21 +13,21 @@
       "pct": -0.25
     },
     "SENSEX": {
-      "price": 84350.42,
-      "change": -254.77,
-      "pct": -0.3
+      "price": 84602.55,
+      "change": -2.64,
+      "pct": -0.0
     },
     "INDIA VIX": {
       "price": 14.97,
       "change": 0.12,
-      "pct": 0.79
+      "pct": 0.81
     }
   },
   "breadth": {
-    "bullish": 64,
-    "neutral": 10,
+    "bullish": 65,
+    "neutral": 9,
     "bearish": 23,
-    "summary_hi": "बाज़ार आज <b>तेज़ी (bullish)</b> की तरफ़ है — 97 में से 64 stocks में खरीदारी का रुझान। माहौल खरीदारी के पक्ष में, पर SL ज़रूर रखें।"
+    "summary_hi": "बाज़ार आज <b>तेज़ी (bullish)</b> की तरफ़ है — 97 में से 65 stocks में खरीदारी का रुझान। माहौल खरीदारी के पक्ष में, पर SL ज़रूर रखें।"
   },
   "sectors": [
     {
@@ -59,7 +59,7 @@
       "strength": "strong"
     },
     {
-      "name": "Auto",
+      "name": "Insurance",
       "strength": "strong"
     }
   ],
@@ -89,10 +89,10 @@
       "rr": 1.33,
       "rsi": 65.7,
       "adx": 34.8,
-      "vol": 2.46,
-      "pe": 43.6,
+      "vol": 2.42,
+      "pe": 44.7,
       "roe": 13,
-      "mcap": "4.8L Cr",
+      "mcap": "4.9L Cr",
       "support": [
         1872,
         1852
@@ -114,53 +114,9 @@
         1927.0,
         1991.0
       ],
-      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 34.8 (trend दमदार है), RSI 65.7। Volume average से 2.46× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
+      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 34.8 (trend दमदार है), RSI 65.7। Volume average से 2.42× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
       "watch_hi": "₹1,927 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
       "exit_hi": "T1 ₹2,076 पर आधा profit book करें, बाकी T2 ₹2,140 के लिए रखें। SL ₹1,927 trailing करते रहें।"
-    },
-    {
-      "symbol": "INDHOTEL",
-      "sector": "Hospitality",
-      "direction": "LONG",
-      "rating": "BUY",
-      "setup": "Bullish Pullback to EMA20",
-      "score": 73,
-      "cmp": 919,
-      "entry": 919,
-      "sl": 885,
-      "t1": 964,
-      "t2": 998,
-      "rr": 1.33,
-      "rsi": 61.9,
-      "adx": 45.0,
-      "vol": 1.04,
-      "pe": 59.2,
-      "roe": 17,
-      "mcap": "1.3L Cr",
-      "support": [
-        708,
-        705
-      ],
-      "resistance": [
-        926
-      ],
-      "spark": [
-        884.8,
-        894.3,
-        918.0,
-        921.0,
-        901.9,
-        905.85,
-        906.9,
-        904.5,
-        920.9,
-        903.85,
-        920.25,
-        918.7
-      ],
-      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 45.0 (trend दमदार है), RSI 61.9 healthy। Volume सामान्य है।",
-      "watch_hi": "₹885 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹926 resistance है, वहाँ रुक सकता है।",
-      "exit_hi": "T1 ₹964 पर आधा profit book करें, बाकी T2 ₹998 के लिए रखें। SL ₹885 trailing करते रहें।"
     },
     {
       "symbol": "BAJFINANCE",
@@ -177,10 +133,10 @@
       "rr": 1.33,
       "rsi": 56.8,
       "adx": 28.2,
-      "vol": 0.87,
-      "pe": 31.7,
+      "vol": 0.83,
+      "pe": 31.5,
       "roe": 19,
-      "mcap": "7.0L Cr",
+      "mcap": "6.9L Cr",
       "support": [
         1078,
         1050
@@ -221,10 +177,10 @@
       "rr": 1.33,
       "rsi": 59.0,
       "adx": 36.3,
-      "vol": 0.65,
-      "pe": 32.2,
+      "vol": 0.63,
+      "pe": 32.8,
       "roe": 18,
-      "mcap": "5.7L Cr",
+      "mcap": "5.9L Cr",
       "support": [
         4100,
         3595
@@ -267,7 +223,7 @@
       "rsi": 57.3,
       "adx": 33.9,
       "vol": 0.59,
-      "pe": 66.6,
+      "pe": 66.7,
       "roe": 8,
       "mcap": "1.1L Cr",
       "support": [
@@ -310,10 +266,10 @@
       "rr": 1.33,
       "rsi": 79.3,
       "adx": 42.6,
-      "vol": 1.59,
-      "pe": 61.7,
+      "vol": 1.58,
+      "pe": 62.1,
       "roe": 23,
-      "mcap": "—",
+      "mcap": "1.7L Cr",
       "support": [
         48445,
         48370
@@ -335,7 +291,7 @@
         56900.0,
         57700.0
       ],
-      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 42.6 (trend दमदार है), RSI 79.3। Volume average से 1.59× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
+      "why_hi": "20-दिन high के ऊपर breakout हुआ है। ADX 42.6 (trend दमदार है), RSI 79.3। Volume average से 1.58× ज़्यादा — खरीदारों का दम। यानी असली खरीदारी, fake नहीं।",
       "watch_hi": "₹55,709 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें।",
       "exit_hi": "T1 ₹60,355 पर आधा profit book करें, बाकी T2 ₹62,345 के लिए रखें। SL ₹55,709 trailing करते रहें।"
     },
@@ -354,7 +310,7 @@
       "rr": 1.33,
       "rsi": 48.4,
       "adx": 24.2,
-      "vol": 0.74,
+      "vol": 0.62,
       "pe": 60.9,
       "roe": 80,
       "mcap": "2.5L Cr",
@@ -385,6 +341,50 @@
       "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
     },
     {
+      "symbol": "INDHOTEL",
+      "sector": "Hospitality",
+      "direction": "LONG",
+      "rating": "BUY",
+      "setup": "Bullish Pullback to EMA20",
+      "score": 65,
+      "cmp": 919,
+      "entry": 919,
+      "sl": 885,
+      "t1": 964,
+      "t2": 998,
+      "rr": 1.33,
+      "rsi": 61.9,
+      "adx": 45.0,
+      "vol": 1.0,
+      "pe": 58.8,
+      "roe": 17,
+      "mcap": "1.3L Cr",
+      "support": [
+        708,
+        705
+      ],
+      "resistance": [
+        926
+      ],
+      "spark": [
+        884.8,
+        894.3,
+        918.0,
+        921.0,
+        901.9,
+        905.85,
+        906.9,
+        904.5,
+        920.9,
+        903.85,
+        920.25,
+        918.7
+      ],
+      "why_hi": "Stock uptrend में है और support के पास pullback आया है — सस्ते में खरीदने का मौका। ADX 45.0 (trend दमदार है), RSI 61.9 healthy। Volume सामान्य है।",
+      "watch_hi": "₹885 (SL) के नीचे बंद हुआ तो setup टूटा — तुरंत निकलें। ₹926 resistance है, वहाँ रुक सकता है।",
+      "exit_hi": "T1 ₹964 पर आधा profit book करें, बाकी T2 ₹998 के लिए रखें। SL ₹885 trailing करते रहें।"
+    },
+    {
       "symbol": "COALINDIA",
       "sector": "Power",
       "direction": "SHORT",
@@ -399,8 +399,8 @@
       "rr": 1.33,
       "rsi": 43.6,
       "adx": 24.3,
-      "vol": 0.69,
-      "pe": 7.2,
+      "vol": 0.68,
+      "pe": 7.1,
       "roe": 28,
       "mcap": "2.4L Cr",
       "support": [
@@ -444,10 +444,10 @@
       "rr": 1.33,
       "rsi": 41.5,
       "adx": 22.1,
-      "vol": 0.69,
-      "pe": 5.6,
+      "vol": 0.65,
+      "pe": 5.5,
       "roe": 12,
-      "mcap": "2.8L Cr",
+      "mcap": "2.7L Cr",
       "support": [
         220,
         219
@@ -489,8 +489,8 @@
       "rr": 1.33,
       "rsi": 52.2,
       "adx": 22.9,
-      "vol": 0.67,
-      "pe": 24.4,
+      "vol": 0.65,
+      "pe": 24.1,
       "roe": 21,
       "mcap": "1.5L Cr",
       "support": [
