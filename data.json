@@ -1,5 +1,5 @@
 {
-  "updated_at": "25 Dec 2026, 2:10 PM",
+  "updated_at": "25 Dec 2026, 9:29 PM",
   "is_demo": false,
   "market": {
     "NIFTY 50": {
@@ -90,7 +90,7 @@
       "rsi": 45.4,
       "adx": 23.8,
       "vol": 1.04,
-      "pe": 60.0,
+      "pe": 60.6,
       "roe": 80,
       "mcap": "2.5L Cr",
       "support": [
@@ -224,9 +224,9 @@
       "rsi": 56.2,
       "adx": 23.6,
       "vol": 0.83,
-      "pe": 4.2,
+      "pe": 4.3,
       "roe": 23,
-      "mcap": "—",
+      "mcap": "2.1L Cr",
       "support": [
         142,
         141
