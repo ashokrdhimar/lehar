@@ -1,5 +1,5 @@
 {
-  "updated_at": "24 Dec 2026, 9:20 PM",
+  "updated_at": "25 Dec 2026, 2:10 PM",
   "is_demo": false,
   "market": {
     "NIFTY 50": {
@@ -13,14 +13,14 @@
       "pct": -0.02
     },
     "SENSEX": {
-      "price": 82141.19,
-      "change": -824.14,
-      "pct": -0.99
+      "price": 82179.2,
+      "change": -786.12,
+      "pct": -0.95
     },
     "INDIA VIX": {
-      "price": 12.65,
+      "price": 12.66,
       "change": -0.41,
-      "pct": -3.18
+      "pct": -3.14
     }
   },
   "breadth": {
@@ -75,50 +75,6 @@
   },
   "setups": [
     {
-      "symbol": "ICICIPRULI",
-      "sector": "Insurance",
-      "direction": "SHORT",
-      "rating": "SHORT_SETUP",
-      "setup": "EMA 20/50 Bearish Cross",
-      "score": 72,
-      "cmp": 446,
-      "entry": 446,
-      "sl": 465,
-      "t1": 422,
-      "t2": 403,
-      "rr": 1.33,
-      "rsi": 41.3,
-      "adx": 18.1,
-      "vol": 3.12,
-      "pe": 35.6,
-      "roe": 13,
-      "mcap": "62,529 Cr",
-      "support": [
-        402
-      ],
-      "resistance": [
-        466,
-        471
-      ],
-      "spark": [
-        467.0,
-        462.5,
-        454.8,
-        458.0,
-        464.0,
-        463.5,
-        467.15,
-        455.2,
-        451.9,
-        454.85,
-        447.0,
-        446.3
-      ],
-      "why_hi": "EMA 20/50 Bearish Cross — बिकवाली का दबाव दिख रहा है। ADX 18.1 (trend अभी कमज़ोर है नीचे की तरफ़), RSI 41.3 कमज़ोरी दिखा रहा है। Volume average से 3.12× ज़्यादा — खरीदारों का दम।",
-      "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹465 (इसके ऊपर गया तो निकलें)।",
-      "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
-    },
-    {
       "symbol": "NESTLEIND",
       "sector": "FMCG",
       "direction": "SHORT",
@@ -133,8 +89,8 @@
       "rr": 1.33,
       "rsi": 45.4,
       "adx": 23.8,
-      "vol": 1.07,
-      "pe": 60.6,
+      "vol": 1.04,
+      "pe": 60.0,
       "roe": 80,
       "mcap": "2.5L Cr",
       "support": [
@@ -178,7 +134,7 @@
       "rr": 1.33,
       "rsi": 58.1,
       "adx": 32.4,
-      "vol": 0.29,
+      "vol": 0.28,
       "pe": 7.7,
       "roe": 12,
       "mcap": "1.5L Cr",
@@ -222,7 +178,7 @@
       "rr": 1.33,
       "rsi": 52.8,
       "adx": 35.4,
-      "vol": 0.71,
+      "vol": 0.69,
       "pe": 20.0,
       "roe": 16,
       "mcap": "11.7L Cr",
@@ -312,7 +268,7 @@
       "rr": 1.33,
       "rsi": 37.9,
       "adx": 20.1,
-      "vol": 1.63,
+      "vol": 1.62,
       "pe": "—",
       "roe": -60,
       "mcap": "2.0L Cr",
@@ -337,7 +293,7 @@
         5412.5,
         5300.0
       ],
-      "why_hi": "Bearish Breakdown (Volume) — बिकवाली का दबाव दिख रहा है। ADX 20.1 (trend ठीक-ठाक है नीचे की तरफ़), RSI 37.9 कमज़ोरी दिखा रहा है। Volume average से 1.63× ज़्यादा — खरीदारों का दम।",
+      "why_hi": "Bearish Breakdown (Volume) — बिकवाली का दबाव दिख रहा है। ADX 20.1 (trend ठीक-ठाक है नीचे की तरफ़), RSI 37.9 कमज़ोरी दिखा रहा है। Volume average से 1.62× ज़्यादा — खरीदारों का दम।",
       "watch_hi": "यह गिरावट का setup है। short करें तो SL ₹5,516 (इसके ऊपर गया तो निकलें)।",
       "exit_hi": "short नहीं करते तो इसे खरीदने की गलती न करें — अभी इस stock से दूर रहें।"
     },
@@ -356,7 +312,7 @@
       "rr": 1.33,
       "rsi": 42.5,
       "adx": 21.3,
-      "vol": 0.8,
+      "vol": 0.78,
       "pe": 38.7,
       "roe": 5,
       "mcap": "1.1L Cr",
